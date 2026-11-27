@@ -1,0 +1,293 @@
+{
+  "name": "zovo-stylelint-postcss-auditor",
+  "displayName": "Stylelint & PostCSS Auditor",
+  "description": "Inspect .stylelintrc, stylelint.config and postcss.config files offline in VS Code: rules, deprecated checks, plugin order and hygiene.",
+  "version": "0.1.0",
+  "publisher": "zovo",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/zovo-stylelint-postcss-auditor"
+  },
+  "bugs": {
+    "url": "https://github.com/theluckystrike/zovo-stylelint-postcss-auditor/issues"
+  },
+  "homepage": "https://github.com/theluckystrike/zovo-stylelint-postcss-auditor#readme",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "stylelint",
+    "postcss",
+    "css",
+    "scss",
+    "linter",
+    "autoprefixer",
+    "config",
+    "audit",
+    "offline"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onUri",
+    "onCustomEditor:zovo-stylelintpostcss.viewer"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "zovo-stylelintpostcss.viewer",
+        "displayName": "Stylelint & PostCSS Auditor",
+        "selector": [
+          { "filenamePattern": ".stylelintrc" },
+          { "filenamePattern": ".stylelintrc.json" },
+          { "filenamePattern": ".stylelintrc.yml" },
+          { "filenamePattern": ".stylelintrc.yaml" },
+          { "filenamePattern": "stylelint.config.js" },
+          { "filenamePattern": "stylelint.config.mjs" },
+          { "filenamePattern": "stylelint.config.cjs" },
+          { "filenamePattern": "postcss.config.js" },
+          { "filenamePattern": "postcss.config.mjs" },
+          { "filenamePattern": "postcss.config.cjs" },
+          { "filenamePattern": ".postcssrc.json" }
+        ],
+        "priority": "default"
+      }
+    ],
+    "commands": [
+      {
+        "command": "zovoStylelintPostcss.openWith",
+        "title": "Open in Stylelint & PostCSS Auditor",
+        "category": "Stylelint & PostCSS Auditor",
+        "icon": "$(settings-gear)"
+      },
+      {
+        "command": "zovoStylelintPostcss.openSample",
+        "title": "Open the Sample Stylelint Config",
+        "category": "Stylelint & PostCSS Auditor"
+      },
+      {
+        "command": "zovoStylelintPostcss.openWalkthrough",
+        "title": "Get Started",
+        "category": "Stylelint & PostCSS Auditor"
+      },
+      {
+        "command": "zovoStylelintPostcss.moreViewers",
+        "title": "More free tools by Zovo",
+        "category": "Stylelint & PostCSS Auditor"
+      },
+      {
+        "command": "zovoStylelintPostcss.supportDeveloper",
+        "title": "Support the developer",
+        "category": "Stylelint & PostCSS Auditor"
+      },
+      {
+        "command": "zovoStylelintPostcss.auditStylelintPostcssConfig",
+        "title": "Audit Stylelint and PostCSS config (Pro, 1 free try)",
+        "category": "Stylelint & PostCSS Auditor"
+      },
+      {
+        "command": "zovoStylelintPostcss.diffStylelintPostcssConfig",
+        "title": "Compare two CSS linter configs (Pro, 1 free try)",
+        "category": "Stylelint & PostCSS Auditor"
+      },
+      {
+        "command": "zovoStylelintPostcss.exportStylelintPostcssInventory",
+        "title": "Export CSS linter config report (Pro, 1 free try)",
+        "category": "Stylelint & PostCSS Auditor"
+      },
+      {
+        "command": "zovoStylelintPostcss.zovoPro.auditStylelintPostcssConfig",
+        "title": "Zovo Pro: Audit Stylelint and PostCSS config"
+      },
+      {
+        "command": "zovoStylelintPostcss.zovoPro.diffStylelintPostcssConfig",
+        "title": "Zovo Pro: Compare two CSS linter configs"
+      },
+      {
+        "command": "zovoStylelintPostcss.zovoPro.exportStylelintPostcssInventory",
+        "title": "Zovo Pro: Export CSS linter config report"
+      },
+      {
+        "command": "zovoStylelintPostcss.zovoTitle.auditStylelintPostcssConfig",
+        "title": "Zovo Pro: Audit Stylelint and PostCSS config"
+      },
+      {
+        "command": "zovoStylelintPostcss.zovoTitle.diffStylelintPostcssConfig",
+        "title": "Zovo Pro: Compare two CSS linter configs"
+      },
+      {
+        "command": "zovoStylelintPostcss.zovoTitle.exportStylelintPostcssInventory",
+        "title": "Zovo Pro: Export CSS linter config report"
+      },
+      {
+        "command": "zovoStylelintPostcss.getPro",
+        "title": "Get Zovo Pro (USD 19 once, all Zovo extensions)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoStylelintPostcss.payWithPayPal",
+        "title": "Pay for Zovo Pro with PayPal (USD 19, team of 5 USD 59)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoStylelintPostcss.unlockWithSponsors",
+        "title": "I already paid: activate with GitHub Sponsors",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoStylelintPostcss.enterLicenseKey",
+        "title": "Enter Zovo Pro license key",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoStylelintPostcss.removeLicense",
+        "title": "Remove Zovo Pro from this editor",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoStylelintPostcss.payByCard",
+        "title": "Pay for Zovo Pro by card (USD 19)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoStylelintPostcss.enterKey",
+        "title": "Enter a key",
+        "category": "Zovo Pro"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "zovoStylelintPostcss.zovoTitle.auditStylelintPostcssConfig",
+          "when": "activeCustomEditorId == 'zovo-stylelintpostcss.viewer' && config.zovoStylelintPostcss.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoStylelintPostcss.zovoTitle.diffStylelintPostcssConfig",
+          "when": "activeCustomEditorId == 'zovo-stylelintpostcss.viewer' && config.zovoStylelintPostcss.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoStylelintPostcss.zovoTitle.exportStylelintPostcssInventory",
+          "when": "activeCustomEditorId == 'zovo-stylelintpostcss.viewer' && config.zovoStylelintPostcss.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "zovoStylelintPostcss.openWith",
+          "when": "resourceFilename =~ /^(\\.stylelintrc(\\.(json|ya?ml))?|stylelint\\.config\\.[cm]?js|postcss\\.config\\.[cm]?js|\\.postcssrc\\.json)$/i && !explorerResourceIsFolder",
+          "group": "navigation@9"
+        },
+        {
+          "command": "zovoStylelintPostcss.zovoPro.auditStylelintPostcssConfig",
+          "when": "resourceFilename =~ /^(\\.stylelintrc(\\.(json|ya?ml))?|stylelint\\.config\\.[cm]?js|postcss\\.config\\.[cm]?js|\\.postcssrc\\.json)$/i && !explorerResourceIsFolder && config.zovoStylelintPostcss.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoStylelintPostcss.zovoPro.diffStylelintPostcssConfig",
+          "when": "resourceFilename =~ /^(\\.stylelintrc(\\.(json|ya?ml))?|stylelint\\.config\\.[cm]?js|postcss\\.config\\.[cm]?js|\\.postcssrc\\.json)$/i && !explorerResourceIsFolder && config.zovoStylelintPostcss.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoStylelintPostcss.zovoPro.exportStylelintPostcssInventory",
+          "when": "resourceFilename =~ /^(\\.stylelintrc(\\.(json|ya?ml))?|stylelint\\.config\\.[cm]?js|postcss\\.config\\.[cm]?js|\\.postcssrc\\.json)$/i && !explorerResourceIsFolder && config.zovoStylelintPostcss.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "commandPalette": [
+        { "command": "zovoStylelintPostcss.auditStylelintPostcssConfig", "when": "config.zovoStylelintPostcss.showProTools" },
+        { "command": "zovoStylelintPostcss.diffStylelintPostcssConfig", "when": "config.zovoStylelintPostcss.showProTools" },
+        { "command": "zovoStylelintPostcss.exportStylelintPostcssInventory", "when": "config.zovoStylelintPostcss.showProTools" },
+        { "command": "zovoStylelintPostcss.zovoPro.auditStylelintPostcssConfig", "when": "false" },
+        { "command": "zovoStylelintPostcss.zovoPro.diffStylelintPostcssConfig", "when": "false" },
+        { "command": "zovoStylelintPostcss.zovoPro.exportStylelintPostcssInventory", "when": "false" },
+        { "command": "zovoStylelintPostcss.zovoTitle.auditStylelintPostcssConfig", "when": "false" },
+        { "command": "zovoStylelintPostcss.zovoTitle.diffStylelintPostcssConfig", "when": "false" },
+        { "command": "zovoStylelintPostcss.zovoTitle.exportStylelintPostcssInventory", "when": "false" }
+      ]
+    },
+    "configuration": {
+      "title": "Stylelint & PostCSS Auditor",
+      "properties": {
+        "zovoStylelintPostcss.maxFileMB": {
+          "type": "number",
+          "default": 16,
+          "minimum": 1,
+          "maximum": 128,
+          "description": "Stylelint and PostCSS config files up to this size open in Stylelint & PostCSS Auditor."
+        },
+        "zovoStylelintPostcss.pageSize": {
+          "type": "number",
+          "default": 100,
+          "minimum": 20,
+          "maximum": 500,
+          "description": "Parsed rules, plugins, overrides and findings shown on one page."
+        },
+        "zovoStylelintPostcss.showProTools": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Zovo Pro tools (config audit, config diff and inventory export) in the Command Palette, the Explorer menu, the editor title menu and the viewer toolbar. Everything free stays visible."
+        },
+        "zovoStylelintPostcss.askForRating": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask once for a store rating after 3 Stylelint or PostCSS config files open without an error across 2 days. Choosing No thanks never asks again. Nothing is sent anywhere."
+        },
+        "zovoStylelintPostcss.showSupportLinks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the small Rate, More free tools and Zovo Pro links at the bottom of the viewer. Nothing is sent anywhere."
+        },
+        "zovo.stylelintpostcss.trial.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the 7-day Zovo Pro trial button in the Pro panel."
+        }
+      }
+    },
+    "walkthroughs": [
+      {
+        "id": "zovoStylelintPostcss.start",
+        "title": "Get started with Stylelint & PostCSS Auditor",
+        "description": "Inspect .stylelintrc, stylelint.config and postcss.config files offline in VS Code.",
+        "steps": [
+          {
+            "id": "open",
+            "title": "Open a Stylelint or PostCSS config",
+            "description": "Click any .stylelintrc.json, stylelint.config.js or postcss.config.js file in the Explorer, or run Open in Stylelint & PostCSS Auditor.\n[Open the sample Stylelint config](command:zovoStylelintPostcss.openSample)",
+            "media": {
+              "image": "images/screenshot.png",
+              "altText": "A .stylelintrc.json file open in the viewer showing rules, deprecated checks, ignore globs and hygiene findings."
+            },
+            "completionEvents": [
+              "onCommand:zovoStylelintPostcss.openSample"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node scripts/test.js",
+    "package": "npx -y @vscode/vsce@3 package --no-dependencies"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=679878"
+  }
+}
